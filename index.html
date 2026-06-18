@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex com Favoritos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="pokedex-header">
+        <h1>Pokédex</h1>
+        
+        <!-- Controles Superiores -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Digite o nome ou número do Pokémon">
+            <button id="btn-search" class="btn btn-primary">Pesquisar</button>
+            <button id="btn-random" class="btn btn-dark">Aleatório</button>
+            <button id="btn-reset" class="btn btn-dark">Voltar</button>
+        </div>
+
+        <!-- Filtros Inferiores -->
+        <div class="filter-bar">
+            <select id="type-filter" class="select-custom">
+                <option value="todos">Todos</option>
+                <option value="fogo"> 🔥Fogo</option>
+                <option value="agua"> 💧Água</option>
+                <option value="planta">🌱Planta</option>
+                <option value="eletricidade">⚡ Eletricidade</option>
+            </select>
+            <button id="btn-favorites" class="btn btn-dark">Meus Favoritos</button>
+        </div>
+    </header>
+
+    <!-- Vitrine principal -->
+    <main class="pokedex-display" id="pokedex-container">
+        <!-- Gerado via JS -->
+    </main>
+
+    <!-- JANELA MODAL (Detalhes) -->
+    <div id="pokemon-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-button">&times;</span>
+            
+            <div class="modal-body">
+                <div class="modal-left">
+                    <img src="" id="modal-img" alt="Pokémon">
+                    <h2 id="modal-name">Nome</h2>
+                    <span id="modal-id" class="pokemon-id">#000</span>
+                </div>
+                
+                <div class="modal-right">
+                    <h3>Informações Técnicas</h3>
+                    <hr>
+                    <p><strong>Tipo(s):</strong> <span id="modal-types"></span></p>
+                    <p><strong>Altura:</strong> <span id="modal-height"></span></p>
+                    <p><strong>Peso:</strong> <span id="modal-weight"></span></p>
+                    <p><strong>Habilidades:</strong></p>
+                    <ul id="modal-abilities"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
